@@ -1,4 +1,6 @@
 import { getUserSystem } from "@/utils/utils";
+import Link from "next/link";
+import { ChevronRight } from 'lucide-react';
 export default function Home() {
   const system = getUserSystem();
   return (
@@ -11,6 +13,12 @@ export default function Home() {
             {system.name}
           </span>
         </h2>
+      </div>
+      <div className='flex justify-center items-center'>
+        <Link className=" text-xl btn btn-soft btn-primary flex justify-center items-center gap-2" href={"/"}>
+          Next
+          <ChevronRight className="size-5" />
+        </Link>
       </div>
     </main>
   );
