@@ -4,7 +4,7 @@ import { ChevronRight } from "lucide-react";
 export default function Home() {
   const system = getUserSystem();
   return (
-    <main className="flex min-h-screen  items-center justify-center gap-6 flex-col">
+    <div className="flex min-h-screen  items-center justify-center gap-6 flex-col">
       <h1 className="text-9xl">👋</h1>
       <h2 className="text-2xl font-bold">
         Welcome to your {" "}
@@ -19,6 +19,6 @@ export default function Home() {
         Next
         <ChevronRight className="size-5" />
       </Link>
-    </main >
+    </div >
   );
 }
