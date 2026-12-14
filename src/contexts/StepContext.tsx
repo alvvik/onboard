@@ -4,6 +4,9 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 
 export const onboardingSteps = [
   { id: "welcome", label: "Welccome" },
+  {
+    id: "systemSetup", label: "System setup"
+  }
 ] as const;
 
 export type OnboardingStepId = (typeof onboardingSteps)[number]["id"];
