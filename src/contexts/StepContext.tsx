@@ -3,7 +3,7 @@
 import { createContext, useContext, useState, type ReactNode } from "react";
 
 export const onboardingSteps = [
-  { id: "welcome", label: "Welccome" },
+  { id: "welcome", label: "Welcome" },
   {
     id: "systemSetup", label: "System setup"
   }
