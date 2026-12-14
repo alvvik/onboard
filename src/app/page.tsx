@@ -7,7 +7,7 @@ export default function Home() {
     <main className="flex min-h-screen  items-center justify-center gap-6 flex-col">
       <h1 className="text-9xl">👋</h1>
       <h2 className="text-2xl font-bold">
-        Welcome on your {" "}
+        Welcome to your {" "}
         <span style={{ color: system.color }} className="font-black">
           {system.name}
         </span>
