@@ -11,7 +11,7 @@ export function Sidebar() {
   return (
     <aside
       className="w-64 shrink-0 border-r border-base-300 p-6"
-      aria-label="Postęp konfiguracji"
+      aria-label="Configuration steps"
     >
       <ul className="steps steps-vertical">
         {onboardingSteps.map((step, index) => (

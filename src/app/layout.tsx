@@ -11,14 +11,10 @@ const LatoFont = Lato({
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${LatoFont.variable} h-full antialiased`}>
-      <head>
-        <title>Onboard</title>
-        <meta name="description" content="Welcome app for linux" />
-      </head>
-      <body className="min-h-full flex items-center">
+      <body className="min-h-full flex items-center px-24">
         <StepContextProvider>
           <Sidebar />
-          <main className="min-w-0 flex-1">{children}</main>
+          <main className="min-w-0 flex-1 ">{children}</main>
         </StepContextProvider>
       </body>
     </html>
