@@ -14,7 +14,7 @@ export default function Home() {
       </h2>
       <Link
         className=" text-xl btn btn-soft btn-primary flex justify-center items-center gap-2"
-        href={"/"}
+        href={"systemsetup"}
       >
         Next
         <ChevronRight className="size-5" />
