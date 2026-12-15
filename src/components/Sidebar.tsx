@@ -17,7 +17,7 @@ export function Sidebar() {
         {onboardingSteps.map((step, index) => (
           <li
             key={step.id}
-            className={`step ${index <= currentIndex ? "step-primary" : ""}`}
+            className={`step ${index === currentIndex ? "step-primary" : ""}`}
             aria-current={step.id === currentStep ? "step" : undefined}
           >
             {step.label}
